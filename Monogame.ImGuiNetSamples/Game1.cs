@@ -2278,7 +2278,7 @@ namespace Monogame.ImGuiNetSamples
                 // (we should eventually provide this as an automatic layout feature, but for now you can do it manually)
                 ImGui.Text("Manually wrapping:");
                 int buttons_count = 20;
-                float window_visible_x2 = ImGui.GetWindowPos().X + ImGui.GetWindowContentRegionMax().X;
+                float window_visible_x2 = ImGui.GetCursorScreenPos() - ImGui.GetWindowPos().X;
                 for (int n = 0; n < buttons_count; n++)
                 {
                     ImGui.PushID(n);
