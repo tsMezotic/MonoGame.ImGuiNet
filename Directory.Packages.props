@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="ImGui.NET" Version="1.90.1.1" />
+    <PackageVersion Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageVersion Include="MonoGame.Content.Builder.Task" Version="3.8.6.1" />
+  </ItemGroup>
+</Project>
